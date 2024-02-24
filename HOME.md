@@ -1,4 +1,5 @@
-## 本地环境调试环境配置同步Dockerfile如下：
+## 快速上手 
+本地环境调试环境配置同步Dockerfile如下
 ### Window系统:
 **local.properties配置**  
 sdk.dir=C\:\\Android\\Sdk   
